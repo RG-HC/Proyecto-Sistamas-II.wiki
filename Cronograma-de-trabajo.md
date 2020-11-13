@@ -1,2 +1,1 @@
-## Cronograma de trabajo 
-
+![](https://cdn.discordapp.com/attachments/510327484395552771/776686025937518612/WhatsApp_Image_2020-11-12_at_11.22.51_PM.jpeg)
