@@ -13,5 +13,5 @@
 * **Ciudad:** Campeche.
 * **Ocupación:** Estudiante.
 * **Fecha de Nacimiento:** 20/08/1999
-* **Objetivos y Motivaciones:** Crear un juego y tener una familia .
-* **Un día normal en la vida de:** Mi familia es una de mis motivaciones ya que ellos al igual que yo nos esforzamos para salir adelante..
+* **Objetivos y Motivaciones:** Mi familia es una de mis motivaciones ya que ellos al igual que yo nos esforzamos para salir adelante .
+* **Un día normal en la vida de:** ..
