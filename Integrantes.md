@@ -14,4 +14,4 @@
 * **Ocupación:** Estudiante.
 * **Fecha de Nacimiento:** 20/08/1999
 * **Objetivos y Motivaciones:** Mi familia es una de mis motivaciones ya que ellos al igual que yo nos esforzamos para salir adelante .
-* **Un día normal en la vida de:** ..
+* **Un día normal en la vida de:** Por las mañanas al despertar arreglo mi cuarto, limpio mi casa, cocino, leo y Hago los deberes de la escuela.
