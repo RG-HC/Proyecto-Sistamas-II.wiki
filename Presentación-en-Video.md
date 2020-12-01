@@ -8,3 +8,6 @@
 
 ## Infraestructura utilizada y Demostración de la Funcionalidad de la aplicación:
 ### https://drive.google.com/file/d/1e_Pi0B3yTDN3TTPq-cXKBuC34s-ZqnvJ/view?usp=sharing
+
+## Lecciones aprendidas en el desarrollo de la aplicacion:
+### https://drive.google.com/file/d/18CJ6vBftBJt43HkuiM5kqKunqNEIACvL/view?usp=sharing
